@@ -39,6 +39,6 @@ Thumbs.db
 # -----------------
 .env                # Environment variables (API keys, secrets)
 *.log               # Logs
-dump/               # PR dump files
+dumps/              # PR dump files
 data/               # Any embeddings / DB dumps
 *.ndjson            # JSON Lines files
